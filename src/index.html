@@ -1,15 +1,94 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="pt-BR">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>EBAC Tech Talks</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:ital@0;1&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,700;1,700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,900;1,900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://unpkg.com/aos@next/dist/aos.css" />
+
     <link rel="stylesheet" href="styles/main.scss">
 </head>
 <body>
-    <h1>Olá</h1>
-    <img src="./images/backend.png" alt="">
+    <header class="hero">
+        <div class="container">
+            <img src="./images/ebac_logo.svg" alt="EBAC" class="hero__logo">
+            <p class="hero__text" id="data-evento">
+                O maior evento de tecnologia do Brasil começa em <span id="contador"></span>
+            </p>
+            <div class="infos-bar">
+                <ul class="infos-bar__infos">
+                    <li class="infos-bar__infos__item">
+                        <b>Localização</b>
+                        Allianz Parque - Barra Funda - São Paulo
+                    </li>
+                    <li class="infos-bar__infos__item">
+                        <b>Preço</b>
+                        A partir de R$ 120,00
+                    </li>
+                    <li class="infos-bar__infos__item">
+                        <b>Quando</b>
+                        12/1/2026 às 19hrs
+                    </li>
+                </ul>
+                <a href="#" class="button button--primary">
+                    Garanta sua vaga
+                </a>
+            </div>
+        </div>
+    </header>
 
-    <script src="scripts/main.js"></script>
+    <section class="event event--frontend">
+        <div class="container" data-aos="fade-right">
+            <div class="event__details">
+                <h2 class="event__details__title">Front-end</h2>
+                <p class="event__details__description">
+                    Lorem ipsum dolor sit amet, consectetur adipisicing elit. Voluptates quidem voluptatum voluptatem aliquid ad rerum hic! Nihil, facere itaque est, officia, aliquam a voluptate numquam doloremque animi quod beatae dolor?
+                </p>
+            </div>
+            <img src="./images/frontend.png" alt="Front-end" class="event__image">
+        </div>
+    </section>
+    <section class="event event--ui-ux event--image-left">
+        <div class="container" data-aos="fade-left">
+            <div class="event__details">
+                <h2 class="event__details__title">Front-end</h2>
+                <p class="event__details__description">
+                    Lorem ipsum dolor sit amet, consectetur adipisicing elit. Voluptates quidem voluptatum voluptatem aliquid ad rerum hic! Nihil, facere itaque est, officia, aliquam a voluptate numquam doloremque animi quod beatae dolor?
+                </p>
+            </div>
+            <img src="./images/ui-ux.png" alt="UI/UX" class="event__image">
+        </div>
+    </section>
+    <section class="event event--data-science">
+        <div class="container" data-aos="fade-right">
+            <div class="event__details">
+                <h2 class="event__details__title">Front-end</h2>
+                <p class="event__details__description">
+                    Lorem ipsum dolor sit amet, consectetur adipisicing elit. Voluptates quidem voluptatum voluptatem aliquid ad rerum hic! Nihil, facere itaque est, officia, aliquam a voluptate numquam doloremque animi quod beatae dolor?
+                </p>
+            </div>
+            <img src="./images/data.png" alt="Data Science" class="event__image">
+        </div>
+    </section>
+    <section class="event event--backend event--image-left">
+        <div class="container" data-aos="fade-left">
+            <div class="event__details">
+                <h2 class="event__details__title">Front-end</h2>
+                <p class="event__details__description">
+                    Lorem ipsum dolor sit amet, consectetur adipisicing elit. Voluptates quidem voluptatum voluptatem aliquid ad rerum hic! Nihil, facere itaque est, officia, aliquam a voluptate numquam doloremque animi quod beatae dolor?
+                </p>
+            </div>
+            <img src="./images/backend.png" alt="Back-end" class="event__image">
+        </div>
+    </section>
+
+    <script src="https://unpkg.com/aos@next/dist/aos.js"></script>
+    <script src="./scripts/main.js"></script>
+
 </body>
 </html>
